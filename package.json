@@ -1,0 +1,39 @@
+{
+  "name": "yash-aher-photography",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Yash Aher Photography — wedding, pre-wedding and car photography website.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed:admin": "node scripts/createAdmin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.4.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.4.5",
+    "firebase": "^13.5.0",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.454.0",
+    "mongodb": "^7.6.0",
+    "mongoose": "^8.7.3",
+    "next": "14.2.35",
+    "next-auth": "^4.24.8",
+    "next-cloudinary": "^6.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
